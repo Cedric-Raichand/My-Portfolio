@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dzodzodzi Cedrick portfolio</title>
+<meta name="description" content="Dzodzodzi Cedrick: full-stack software engineer building web, desktop and mobile apps, growing toward application security.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#0a0a0b;--bg2:#121214;--card:#17171a;--line:#2a2721;--ink:#f3efe6;--mute:#a8a294;--gold:#e2b84c;--gold2:#f5d98a;--goldd:#9c7a24;--blue:#4da3ff}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Sora,Inter,sans-serif;line-height:1.08;margin:0}
+h2{font-size:clamp(30px,4vw,44px);margin-bottom:14px}
+a{color:inherit}
+.band{padding-block:clamp(48px,7vw,96px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.lead{color:var(--mute);max-width:62ch;margin:0 0 36px;font-size:17px}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:46px;padding:0 20px;border-radius:999px;font-weight:600;text-decoration:none;border:1px solid var(--gold);transition:transform .2s,box-shadow .2s,background .2s}
+.btn.gold{background:linear-gradient(135deg,var(--gold2),var(--gold) 55%,var(--goldd));color:#141007;border-color:transparent}
+.btn.ghost{color:var(--gold2);background:transparent}
+.btn.blue{border-color:var(--blue);color:var(--blue)}
+.btn:hover{transform:translateY(-2px);box-shadow:0 8px 28px -8px rgba(226,184,76,.55)}
+.btn.blue:hover{box-shadow:0 8px 28px -8px rgba(77,163,255,.6)}
+a:focus-visible,button:focus-visible{outline:2px solid var(--blue);outline-offset:3px}
+svg.i{width:18px;height:18px;flex:none}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:10;background:rgba(10,10,11,.82);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;gap:20px;min-height:64px;padding-inline:max(5vw,16px);max-width:none}
+.logo{font:800 20px Sora,sans-serif;text-decoration:none;color:var(--gold2);display:flex;align-items:center;gap:10px}
+.logo b{display:grid;place-items:center;width:36px;height:36px;border-radius:10px;background:linear-gradient(135deg,var(--gold2),var(--goldd));color:#141007;font-size:15px}
+nav ul{display:flex;gap:4px;list-style:none;margin:0 0 0 auto;padding:0;overflow-x:auto}
+nav ul a{display:block;padding:10px 12px;text-decoration:none;color:var(--mute);font-weight:500;border-radius:8px;white-space:nowrap}
+nav ul a:hover{color:var(--gold2)}
+@media(max-width:640px){nav ul li.x{display:none}}
+</style>
+<nav><div class="wrap">
+  <a class="logo" href="#top"><b>DC</b><span>Cedrick</span></a>
+  <ul>
+    <li class="x"><a href="#about">About</a></li>
+    <li><a href="#projects">Projects</a></li>
+    <li class="x"><a href="#journey">Journey</a></li>
+    <li class="x"><a href="#skills">Skills</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</div></nav>
+
+<style>
+#top{position:relative;overflow:hidden;background:radial-gradient(900px 520px at 78% 40%,rgba(226,184,76,.16),transparent 60%),radial-gradient(600px 400px at 10% 100%,rgba(77,163,255,.10),transparent 60%),var(--bg)}
+#top::before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(226,184,76,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(226,184,76,.07) 1px,transparent 1px);background-size:44px 44px;mask-image:radial-gradient(ellipse at 70% 40%,#000 20%,transparent 70%)}
+.hero{position:relative;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(28px,5vw,72px);align-items:center;min-height:min(82vh,760px)}
+.hi{color:var(--gold2);font-weight:600;font-size:18px;margin:0 0 10px}
+h1{font-size:clamp(40px,6.4vw,76px);font-weight:800;letter-spacing:-.02em;background:linear-gradient(180deg,#fff 30%,var(--gold2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.role{font:700 clamp(20px,2.4vw,26px) Sora,sans-serif;margin:14px 0 18px;color:var(--ink)}
+.role span{color:var(--gold)}
+.term{font:500 15px/1.5 "JetBrains Mono",ui-monospace,monospace;background:#0d0d0f;border:1px solid var(--line);border-radius:12px;padding:14px 16px;max-width:520px;color:var(--mute)}
+.term .p{color:var(--blue)}.term .t{color:var(--ink)}
+.cur{display:inline-block;width:9px;height:1.1em;background:var(--gold);vertical-align:-3px;margin-left:2px;animation:blink 1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.photo{position:relative;aspect-ratio:1;width:min(100%,460px);justify-self:center}
+.photo .ring{position:absolute;inset:0;border-radius:50%;background:conic-gradient(from 210deg,var(--gold2),var(--goldd),var(--blue),var(--gold),var(--gold2));padding:5px;animation:spin 18s linear infinite}
+.photo .ring::after{content:"";position:absolute;inset:5px;border-radius:50%;background:var(--bg)}
+.photo .face{position:absolute;inset:18px;border-radius:50%;overflow:hidden;background:radial-gradient(circle at 50% 35%,#2a2418,#0f0e0c 70%);display:grid;place-items:center;box-shadow:inset 0 0 60px rgba(0,0,0,.8)}
+.photo .face img{width:100%;height:100%;object-fit:cover}
+.photo .face svg{width:78%;height:78%}
+@keyframes spin{to{transform:rotate(360deg)}}
+.chip{position:absolute;display:flex;align-items:center;gap:8px;padding:8px 14px;border-radius:999px;background:rgba(23,23,26,.92);border:1px solid var(--line);font-weight:600;font-size:14px;white-space:nowrap;box-shadow:0 10px 30px -10px #000}
+.chip i{width:8px;height:8px;border-radius:50%;background:var(--gold)}
+.chip.c1{top:8%;left:-4%}.chip.c2{bottom:14%;left:-8%}.chip.c2 i{background:var(--blue)}.chip.c3{top:46%;right:-6%}
+@media(max-width:820px){.hero{grid-template-columns:1fr;min-height:0}.photo{width:min(78vw,340px);order:-1}.chip.c1{left:0}.chip.c2{left:0}.chip.c3{right:0}}
+</style>
+<header id="top" class="band"><div class="wrap hero">
+  <div>
+    <p class="hi">Hello, I'm</p>
+    <h1>Dzodzodzi Cedrick</h1>
+    <p class="role">Full-stack software engineer <span>·</span> web, desktop &amp; mobile</p>
+    <div class="term" aria-label="Terminal"><span class="p">cedrick@ug:~$</span> <span class="t" id="typed">building apps that people can trust</span><span class="cur"></span></div>
+    <div class="cta">
+      <a class="btn gold" href="#projects">View my projects</a>
+      <a class="btn ghost" href="cv.pdf" target="_blank" rel="noopener"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3v12m0 0-5-5m5 5 5-5M4 21h16"/></svg>Download CV</a>
+      <a class="btn blue" href="#contact">Let's talk</a>
+    </div>
+  </div>
+  <div class="photo">
+    <div class="ring"></div>
+    <div class="face" id="face">
+      <!-- To add your photo: replace this <svg> with <img src="me.jpg" alt="Dzodzodzi Cedrick"> -->
+      <svg viewBox="0 0 200 200" role="img" aria-label="Photo coming soon">
+        <defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f5d98a"/><stop offset="1" stop-color="#9c7a24"/></linearGradient></defs>
+        <circle cx="100" cy="78" r="36" fill="url(#g)" opacity=".9"/>
+        <path d="M34 186c6-44 34-66 66-66s60 22 66 66z" fill="url(#g)" opacity=".9"/>
+        <text x="100" y="88" text-anchor="middle" font-family="Sora,sans-serif" font-weight="800" font-size="30" fill="#141007">DC</text>
+      </svg>
+    </div>
+    <span class="chip c1"><i></i>React &amp; React Native</span>
+    <span class="chip c2"><i></i>Learning AppSec + Cloud</span>
+    <span class="chip c3"><i></i>Node &amp; Express</span>
+  </div>
+</div></header>
+
+<style>
+#about{background:var(--bg2);border-block:1px solid var(--line)}
+.about{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:clamp(28px,5vw,64px);align-items:start}
+.about p{color:var(--mute);font-size:17px;margin:0 0 14px;max-width:62ch}
+.about p strong{color:var(--ink)}
+.facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.fact{padding:22px;border-radius:16px;background:var(--card);border:1px solid var(--line)}
+.fact b{display:block;font:800 clamp(34px,4vw,46px) Sora,sans-serif;color:var(--gold)}
+.fact span{color:var(--mute);font-size:15px}
+.fact.blue b{color:var(--blue)}
+@media(max-width:820px){.about{grid-template-columns:1fr}}
+</style>
+<section id="about" class="band"><div class="wrap about">
+  <div>
+    <h2>About me</h2>
+    <p>I'm a final-year <strong>Computer Science student at the University of Ghana</strong> who likes turning messy, everyday problems into apps that just work: a database you can finally see, logs that explain themselves, a Downloads folder that tidies itself.</p>
+    <p>I build across the stack with <strong>JavaScript, React, React Native, Node.js and Electron</strong>, and I ship: my projects are live on the web or installable on Windows.</p>
+    <p>Right now I'm sharpening my full-stack skills. Long term I'm heading toward <strong>application security engineering</strong>, picking up cloud computing on the way, which is why my apps validate their inputs, keep audit trails and refuse unsafe actions by design.</p>
+  </div>
+  <div class="facts">
+    <div class="fact"><b>4</b><span>shipped projects</span></div>
+    <div class="fact blue"><b>72</b><span>automated tests across DeskFlow and LogLens</span></div>
+    <div class="fact blue"><b>2</b><span>live web apps on Render</span></div>
+    <div class="fact"><b>2</b><span>Windows desktop apps</span></div>
+  </div>
+</div></section>
+
+<style>
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+.card{display:flex;flex-direction:column;border-radius:20px;background:var(--card);border:1px solid var(--line);overflow:hidden;transition:border-color .25s,transform .25s,box-shadow .25s}
+.card:hover{border-color:var(--goldd);transform:translateY(-4px);box-shadow:0 20px 50px -24px rgba(226,184,76,.45)}
+.vis{aspect-ratio:16/8;background:radial-gradient(circle at 30% 20%,rgba(226,184,76,.18),transparent 60%),#0e0e10;border-bottom:1px solid var(--line);display:grid;place-items:center;padding:18px}
+.vis svg{width:100%;height:100%}
+.body{padding:22px 24px 24px;display:flex;flex-direction:column;gap:12px;flex:1}
+.body h3{font-size:26px;display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
+.body h3 small{font:600 13px Inter,sans-serif;color:var(--blue);padding:3px 10px;border:1px solid rgba(77,163,255,.4);border-radius:999px}
+.body p{margin:0;color:var(--mute)}
+.body ul{margin:0;padding-left:18px;color:var(--mute)}
+.body li::marker{color:var(--gold)}
+.tags{display:flex;flex-wrap:wrap;gap:8px}
+.tags span{font-size:13px;font-weight:500;padding:4px 10px;border-radius:8px;background:#211e17;color:var(--gold2)}
+.links{display:flex;flex-wrap:wrap;gap:10px;margin-top:auto;padding-top:6px}
+.links .btn{min-height:44px;padding:0 16px;font-size:15px}
+.note{font-size:13px;color:var(--mute);margin:0}
+@media(max-width:820px){.grid{grid-template-columns:1fr}}
+</style>
+<section id="projects" class="band"><div class="wrap">
+  <h2>Things I've built</h2>
+  <p class="lead">Each one solves a real problem and is live or ready to install. Click through to try them or read the code.</p>
+  <div class="grid" id="plist"></div>
+</div></section>
+
+<style>
+#journey{background:var(--bg2);border-block:1px solid var(--line)}
+.road{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;position:relative;margin-top:10px}
+.road::before{content:"";position:absolute;top:27px;left:8%;right:8%;height:4px;border-radius:4px;background:linear-gradient(90deg,var(--gold),var(--gold2) 40%,var(--blue))}
+.stop{position:relative;padding:0 14px;text-align:center}
+.dot{width:58px;height:58px;margin:0 auto 18px;border-radius:50%;display:grid;place-items:center;background:var(--bg);border:3px solid var(--gold);position:relative;z-index:1}
+.dot svg{width:26px;height:26px;color:var(--gold2)}
+.stop.now .dot{background:var(--gold);box-shadow:0 0 0 8px rgba(226,184,76,.18)}
+.stop.now .dot svg{color:#141007}
+.stop.far .dot{border-color:var(--blue)}.stop.far .dot svg{color:var(--blue)}
+.stop em{font-style:normal;font-size:13px;font-weight:600;color:var(--gold)}
+.stop.far em{color:var(--blue)}
+.stop h3{font-size:22px;margin:4px 0 8px}
+.stop p{margin:0 auto;color:var(--mute);max-width:32ch}
+@media(max-width:700px){.road{grid-template-columns:1fr;gap:26px}.road::before{top:8px;bottom:8px;left:28px;right:auto;width:4px;height:auto;background:linear-gradient(180deg,var(--gold),var(--gold2) 40%,var(--blue))}.stop{display:grid;grid-template-columns:58px minmax(0,1fr);gap:0 18px;text-align:left;padding:0}.dot{margin:0;grid-row:span 3}.stop p{margin:0}}
+</style>
+<section id="journey" class="band"><div class="wrap">
+  <h2>Where I'm heading</h2>
+  <p class="lead">A clear path: master building software first, then learn to run it in the cloud and to defend it.</p>
+  <div class="road">
+    <div class="stop now"><div class="dot"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="m8 7-5 5 5 5M16 7l5 5-5 5"/></svg></div><em>Now</em><h3>Full-stack engineer</h3><p>Web, desktop and mobile apps with React, React Native, Node and Electron.</p></div>
+    <div class="stop"><div class="dot"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"><path d="M7 18a4.5 4.5 0 0 1-.6-9 6 6 0 0 1 11.5 1.6A3.8 3.8 0 0 1 17.5 18z"/></svg></div><em>Next</em><h3>Cloud computing</h3><p>Deploying, scaling and securing what I build, starting with Render today.</p></div>
+    <div class="stop far"><div class="dot"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"><path d="M12 3 4 6v6c0 4.5 3.4 8 8 9 4.6-1 8-4.5 8-9V6z"/><path d="m9 12 2 2 4-4"/></svg></div><em>Long term</em><h3>Application security</h3><p>Finding and fixing vulnerabilities, so the apps people rely on stay safe.</p></div>
+  </div>
+</div></section>
+
+<style>
+.sk{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.sg{padding:22px;border-radius:18px;background:var(--card);border:1px solid var(--line)}
+.sg h3{font-size:18px;color:var(--gold2);margin-bottom:12px}
+.sg .tags span{font-size:14px;padding:6px 12px;background:#1f1d19;color:var(--ink);border:1px solid var(--line)}
+.sg.sec{border-color:rgba(77,163,255,.35)}
+.sg.sec h3{color:var(--blue)}
+@media(max-width:900px){.sk{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.sk{grid-template-columns:1fr}}
+</style>
+<section id="skills" class="band"><div class="wrap">
+  <h2>My toolkit</h2>
+  <p class="lead">What I use to take an idea from a blank folder to something people can install or open in a browser.</p>
+  <div class="sk" id="sklist"></div>
+</div></section>
+
+<style>
+#hobbies{background:linear-gradient(180deg,var(--bg2),var(--bg));border-top:1px solid var(--line)}
+.hb{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+.h{position:relative;padding:24px 22px;border-radius:20px;background:var(--card);border:1px solid var(--line);overflow:hidden}
+.h svg{width:64px;height:64px;margin-bottom:14px}
+.h h3{font-size:20px;margin-bottom:6px}
+.h p{margin:0;color:var(--mute);font-size:15px}
+.h::after{content:"";position:absolute;right:-40px;bottom:-40px;width:120px;height:120px;border-radius:50%;background:radial-gradient(circle,rgba(226,184,76,.18),transparent 70%)}
+@media(max-width:900px){.hb{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:460px){.hb{grid-template-columns:1fr}}
+</style>
+<section id="hobbies" class="band"><div class="wrap">
+  <h2>Off the keyboard</h2>
+  <p class="lead">When I'm not coding, I'm on the pitch or holding a controller.</p>
+  <div class="hb">
+    <div class="h"><svg viewBox="0 0 64 64"><circle cx="32" cy="32" r="27" fill="#f3efe6"/><path d="M32 19l9 6.5-3.4 10.6H26.4L23 25.5z" fill="#141007"/><path d="M32 19v-14M41 25.5l12-5M37.6 36.1l8 11M26.4 36.1l-8 11M23 25.5l-12-5" stroke="#141007" stroke-width="2"/><circle cx="32" cy="32" r="27" fill="none" stroke="#e2b84c" stroke-width="3"/></svg><h3>Football</h3><p>Playing the game for real, whenever there's a pitch and a team.</p></div>
+    <div class="h"><svg viewBox="0 0 64 64"><rect x="6" y="18" width="52" height="30" rx="14" fill="#1f1d19" stroke="#e2b84c" stroke-width="3"/><path d="M18 27v12M12 33h12" stroke="#f5d98a" stroke-width="3.5" stroke-linecap="round"/><circle cx="44" cy="29" r="3.2" fill="#4da3ff"/><circle cx="50" cy="35" r="3.2" fill="#e2b84c"/><circle cx="44" cy="41" r="3.2" fill="#f5d98a"/><circle cx="38" cy="35" r="3.2" fill="#4da3ff"/></svg><h3>Football games</h3><p>Taking the same passion to the console, one match at a time.</p></div>
+    <div class="h"><svg viewBox="0 0 64 64"><path d="M6 18h44" stroke="#f5d98a" stroke-width="3" stroke-linecap="round"/><path d="M28 18v6" stroke="#f5d98a" stroke-width="3"/><path d="M12 34c0-6 6-10 16-10h6c8 0 14 4 14 10s-6 8-14 8H20c-5 0-8-3-8-8z" fill="#1f1d19" stroke="#e2b84c" stroke-width="3"/><path d="M34 26c5 0 9 3 10 8H34z" fill="#4da3ff"/><path d="M48 33h10l3-5" stroke="#e2b84c" stroke-width="3" stroke-linecap="round" fill="none"/><path d="M20 42l-4 8h24l-4-8" stroke="#a8a294" stroke-width="3" fill="none" stroke-linecap="round"/></svg><h3>Helicopter games</h3><p>Flight and rescue missions, where timing and control decide everything.</p></div>
+    <div class="h"><svg viewBox="0 0 64 64"><path d="M14 30c0-7 4-12 11-12h8c5 0 8 3 8 7v2h4c4 0 6 3 6 7v6c0 8-6 14-15 14h-6C19 54 14 48 14 40z" fill="#1f1d19" stroke="#e2b84c" stroke-width="3" stroke-linejoin="round"/><path d="M14 34h27M25 18v8M33 18v8" stroke="#e2b84c" stroke-width="3"/><path d="M50 8l-4 8h6l-4 8" stroke="#4da3ff" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><h3>Fighting games</h3><p>Combos, reads and quick reactions: good training for debugging too.</p></div>
+  </div>
+</div></section>
+
+<style>
+#contact{position:relative;overflow:hidden;background:radial-gradient(700px 380px at 50% 0%,rgba(226,184,76,.16),transparent 70%),var(--bg);border-top:1px solid var(--line);text-align:center}
+#contact .lead{margin-inline:auto}
+.cl{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px;max-width:1000px;margin:0 auto}
+.cl a{display:flex;flex-direction:column;align-items:center;gap:10px;padding:22px 10px;border-radius:18px;background:var(--card);border:1px solid var(--line);text-decoration:none;transition:border-color .2s,transform .2s}
+.cl a:hover{border-color:var(--gold);transform:translateY(-3px)}
+.cl svg{width:30px;height:30px;color:var(--gold2)}
+.cl b{font-family:Sora,sans-serif;font-size:16px}
+.cl span{font-size:13px;color:var(--mute);overflow-wrap:anywhere}
+.cl a.wa svg{color:#25d366}.cl a.wa{border-color:rgba(37,211,102,.35)}
+@media(max-width:900px){.cl{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:520px){.cl{grid-template-columns:repeat(2,minmax(0,1fr))}}
+footer{padding:26px max(5vw,16px);border-top:1px solid var(--line);color:var(--mute);font-size:14px;display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between}
+footer a{color:var(--gold2);text-decoration:none}
+</style>
+<section id="contact" class="band"><div class="wrap">
+  <h2>Let's build something</h2>
+  <p class="lead">Open to internships, junior roles and collaborations. The fastest way to reach me is WhatsApp or email.</p>
+  <div class="cl">
+    <a class="wa" href="https://wa.me/233537032441" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.8-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2c0 1.3.9 2.5 1 2.7.1.2 1.8 2.8 4.4 3.9 1.6.7 2.3.8 3.1.6.5-.1 1.5-.6 1.700-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg><b>WhatsApp</b><span>Chat with me</span></a>
+    <a href="mailto:cedrick.dzodzodzi@gmail.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><b>Email</b><span>cedrick.dzodzodzi@gmail.com</span></a>
+    <a href="https://www.linkedin.com/in/cedric-raichand" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.5h4V21H3zm7 0h3.8v1.6h.1c.5-1 1.8-2 3.8-2 4 0 4.8 2.6 4.8 6V21h-4v-5.2c0-1.3 0-2.9-1.8-2.9s-2 1.4-2 2.8V21h-4z"/></svg><b>LinkedIn</b><span>cedric-raichand</span></a>
+    <a href="https://github.com/Cedric-Raichand" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-3.2 19.5c.5.1.7-.2.7-.5v-1.7c-2.8.6-3.4-1.3-3.4-1.3-.5-1.2-1.1-1.5-1.1-1.5-.9-.6.1-.6.1-.6 1 .1 1.5 1 1.5 1 .9 1.5 2.4 1.1 2.9.8.1-.7.4-1.100.6-1.3-2.2-.3-4.6-1.1-4.6-5 0-1.1.4-2 1-2.7-.1-.3-.4-1.3.1-2.7 0 0 .8-.3 2.7 1a9.4 9.4 0 0 1 5 0c1.9-1.3 2.7-1 2.7-1 .5 1.4.2 2.4.1 2.7.6.7 1 1.6 1 2.7 0 3.9-2.4 4.7-4.6 5 .4.3.7.9.7 1.9V21c0 .3.2.6.7.5A10 10 0 0 0 12 2z"/></svg><b>GitHub</b><span>Cedric-Raichand</span></a>
+    <a href="https://www.snapchat.com/add/cedric-raichand" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M12 3c3 0 5 2.2 5 5.2v2.3l1.8-.6c.6 0 .9.7.4 1.1l-2 1.2c.6 2 2.2 3.4 4 3.9-.4.8-1.8 1-2.8 1.2l-.4 1.4-2.2-.2c-1.1 0-2 1.5-3.8 1.5s-2.7-1.5-3.8-1.5l-2.2.2-.4-1.4c-1-.2-2.4-.4-2.8-1.2 1.8-.5 3.4-1.9 4-3.9l-2-1.2c-.5-.4-.2-1.1.4-1.1l1.8.6V8.2C7 5.2 9 3 12 3z"/></svg><b>Snapchat</b><span>cedric-raichand</span></a>
+  </div>
+</div></section>
+<footer><span>© <span id="yr">2026</span> Dzodzodzi Cedrick · Accra, Ghana</span><a href="#top">Back to top ↑</a></footer>
+
+<script>
+{
+const gh='https://github.com/Cedric-Raichand/';
+const V={
+schema:`<svg viewBox="0 0 320 150"><g fill="#17171a" stroke="#e2b84c" stroke-width="1.5"><rect x="12" y="16" width="86" height="64" rx="8"/><rect x="222" y="12" width="86" height="56" rx="8"/><rect x="118" y="82" width="90" height="58" rx="8"/></g><g fill="#e2b84c"><rect x="12" y="16" width="86" height="16" rx="8"/><rect x="222" y="12" width="86" height="16" rx="8"/><rect x="118" y="82" width="90" height="16" rx="8"/></g><g font-family="Inter" font-size="9" font-weight="700" fill="#141007"><text x="20" y="27">users</text><text x="230" y="23">orders</text><text x="126" y="93">order_items</text></g><g fill="#a8a294" font-family="Inter" font-size="8"><text x="20" y="46">id · PK</text><text x="20" y="58">email</text><text x="20" y="70">created_at</text><text x="230" y="42">id · PK</text><text x="230" y="54">user_id · FK</text><text x="126" y="112">order_id · FK</text><text x="126" y="124">qty</text></g><g fill="none" stroke="#4da3ff" stroke-width="1.8"><path d="M98 48C150 48 170 36 222 46"/><path d="M265 68C265 100 240 108 208 112"/></g><rect x="258" y="112" width="50" height="18" rx="9" fill="#3a1714" stroke="#e85d4a"/><text x="283" y="124" text-anchor="middle" font-family="Inter" font-size="8" font-weight="700" fill="#ff8a7a">Breaking</text></svg>`,
+log:`<svg viewBox="0 0 320 150"><g font-family="Inter" font-size="9" fill="#a8a294"><text x="14" y="20">Errors per 15 min</text></g><g>${[18,24,20,40,72,96,64,44,30,52,80,58].map((h,i)=>`<rect x="${14+i*20}" y="${112-h}" width="14" height="${h}" rx="3" fill="${h>70?'#e2b84c':'#4da3ff'}" opacity="${h>70?1:.75}"/>`).join('')}</g><line x1="12" y1="113" x2="256" y2="113" stroke="#2a2721"/><g font-family="Inter" font-size="9"><rect x="262" y="26" width="50" height="24" rx="6" fill="#2a1513"/><text x="287" y="42" text-anchor="middle" fill="#ff8a7a" font-weight="700">ERROR 9</text><rect x="262" y="56" width="50" height="24" rx="6" fill="#2a2312"/><text x="287" y="72" text-anchor="middle" fill="#f5d98a" font-weight="700">WARN 2</text><rect x="262" y="86" width="50" height="24" rx="6" fill="#131c2a"/><text x="287" y="102" text-anchor="middle" fill="#4da3ff" font-weight="700">INFO 4</text></g><text x="14" y="134" font-family="JetBrains Mono,monospace" font-size="8.5" fill="#f3efe6">top: Database timeout ×5</text></svg>`,
+desk:`<svg viewBox="0 0 320 150"><g font-family="Inter" font-size="8.5" font-weight="600"><rect x="12" y="20" width="96" height="112" rx="10" fill="#17171a" stroke="#2a2721"/><text x="22" y="38" fill="#a8a294">Downloads</text>${['report.pdf','photo.jpg','setup.exe','song.mp3','notes.zip'].map((f,i)=>`<text x="22" y="${56+i*15}" fill="#f3efe6">${f}</text>`).join('')}<path d="M118 76h34m-8-7 8 7-8 7" stroke="#e2b84c" stroke-width="2.5" fill="none" stroke-linecap="round"/>${[['Documents','#e2b84c'],['Images','#4da3ff'],['Installers','#f5d98a'],['Audio','#4da3ff'],['Archives','#e2b84c']].map(([n,c],i)=>`<path d="M164 ${18+i*24}h18l4 4h40v14h-62z" fill="#1f1d19" stroke="${c}" stroke-width="1.3"/><text x="170" y="${31+i*24}" fill="${c}">${n}</text>`).join('')}<rect x="236" y="56" width="74" height="40" rx="10" fill="#e2b84c"/><text x="273" y="73" text-anchor="middle" fill="#141007">Approve</text><text x="273" y="86" text-anchor="middle" fill="#141007" font-weight="500">↺ undo anytime</text></g></svg>`,
+hermes:`<svg viewBox="0 0 320 150"><g font-family="Inter" font-size="9" font-weight="600"><rect x="12" y="14" width="296" height="28" rx="8" fill="#17171a" stroke="#2a2721"/><rect x="16" y="18" width="40" height="20" rx="5" fill="#e2b84c"/><text x="36" y="31" text-anchor="middle" fill="#141007">GET</text><text x="64" y="31" fill="#f3efe6" font-family="JetBrains Mono,monospace" font-weight="500">/api/users?page=2</text><rect x="252" y="18" width="52" height="20" rx="5" fill="#4da3ff"/><text x="278" y="31" text-anchor="middle" fill="#06121f">Send</text><text x="14" y="60" fill="#7ee2a8">200 OK</text><text x="62" y="60" fill="#a8a294" font-weight="500">142 ms · 1.2 KB</text><rect x="12" y="68" width="296" height="70" rx="8" fill="#0d0d0f" stroke="#2a2721"/><g font-family="JetBrains Mono,monospace" font-weight="500" font-size="8.5"><text x="22" y="86" fill="#a8a294">{</text><text x="34" y="100" fill="#4da3ff">"name"<tspan fill="#a8a294">: </tspan><tspan fill="#f5d98a">"Ama"</tspan><tspan fill="#a8a294">,</tspan></text><text x="34" y="114" fill="#4da3ff">"role"<tspan fill="#a8a294">: </tspan><tspan fill="#f5d98a">"admin"</tspan></text><text x="22" y="128" fill="#a8a294">}</text></g></g></svg>`
+};
+const P=[
+{n:'SchemaFlow',k:'Web app',v:V.schema,d:'Turns a SQL schema into an interactive map of tables and relationships, so you can understand a database at a glance.',b:['Imports PostgreSQL and MySQL schemas, or connects read-only to a live database','Detects real and inferred relationships and flags junction tables','Compares two versions and labels every change Breaking, Caution or Safe'],t:['React','TypeScript','Node.js','Express'],live:'https://schemaflow-mfpt.onrender.com',repo:gh+'schemaflow'},
+{n:'LogLens',k:'Web app',v:V.log,d:'Makes application logs readable: how many errors, which ones repeat most, and when the trouble started.',b:['Reads three log formats, including JSON lines, and never guesses at lines it cannot parse','CLI, REST API and React web app on one engine','Uploads stay in memory and every input is validated; 32 automated tests'],t:['Node.js','Express','React','Multer'],live:'https://loglens-y6m2.onrender.com',repo:gh+'Loglens'},
+{n:'DeskFlow',k:'Windows app',v:V.desk,d:'A safe file organiser: preview where every file will go, approve it, and undo it if you change your mind.',b:['Never overwrites or deletes; name clashes become report (1).pdf','Refuses system folders and re-checks each file just before moving it','Append-only journal and 40 automated tests on a dependency-free engine'],t:['Electron','React','Node.js','Vite'],dl:gh+'Deskflow/releases/latest',repo:gh+'Deskflow'},
+{n:'Hermes',k:'Windows app',v:V.hermes,d:'A lightweight desktop API client, like a mini Postman, for testing HTTP requests quickly.',b:['GET, POST, PUT, PATCH and DELETE, with a params table synced to the URL','Pretty-printed JSON, response headers, status, time and size','Saved requests and a 50-request history, stored locally'],t:['Electron','JavaScript','HTML & CSS'],dl:gh+'Hermes/releases/latest',repo:gh+'Hermes'}
+];
+const ext='target="_blank" rel="noopener"';
+document.getElementById('plist').innerHTML=P.map(p=>`<article class="card"><div class="vis">${p.v}</div><div class="body"><h3>${p.n}<small>${p.k}</small></h3><p>${p.d}</p><ul>${p.b.map(x=>`<li>${x}</li>`).join('')}</ul><div class="tags">${p.t.map(x=>`<span>${x}</span>`).join('')}</div><div class="links">${p.live?`<a class="btn gold" href="${p.live}" ${ext}>Live demo ↗</a>`:`<a class="btn gold" href="${p.dl}" ${ext}>Download for Windows</a>`}<a class="btn ghost" href="${p.repo}" ${ext}>GitHub</a></div>${p.live?'<p class="note">Free hosting: the first load can take about 30 seconds while it wakes up.</p>':'<p class="note">Windows may warn about an unsigned app: choose More info, then Run anyway.</p>'}</div></article>`).join('');
+
+const S=[
+['Languages',['JavaScript','TypeScript','SQL','HTML','CSS']],
+['Frontend & mobile',['React','React Native','Vite','Responsive UI']],
+['Backend',['Node.js','Express','REST APIs','File uploads']],
+['Desktop',['Electron','electron-builder','Windows installers']],
+['Data & tools',['PostgreSQL','MySQL','Git & GitHub','node:test','ESLint']],
+['Cloud & security',['Render','Input validation','Safe defaults','Audit logs','Least-privilege IPC'],1]
+];
+document.getElementById('sklist').innerHTML=S.map(([h,l,s])=>`<div class="sg${s?' sec':''}"><h3>${h}</h3><div class="tags">${l.map(x=>`<span>${x}</span>`).join('')}</div></div>`).join('');
+
+document.getElementById('yr').textContent=new Date().getFullYear();
+
+const lines=['building apps that people can trust','npm run build && ship it','full-stack today, AppSec tomorrow','git commit -m "one more feature"'];
+const el=document.getElementById('typed');
+if(!matchMedia('(prefers-reduced-motion: reduce)').matches){
+  let li=0,ci=lines[0].length,del=true;
+  const tick=()=>{
+    if(del){ci--;if(ci<=0){del=false;li=(li+1)%lines.length;}}
+    else{ci++;if(ci>=lines[li].length){del=true;el.textContent=lines[li];return setTimeout(tick,2200);}}
+    el.textContent=lines[li].slice(0,Math.max(ci,0));
+    setTimeout(tick,del?35:70);
+  };
+  setTimeout(tick,2400);
+}
+}
+</script>
+</body>
+</html>
